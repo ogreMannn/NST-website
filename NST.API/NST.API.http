@@ -1,0 +1,6 @@
+@NST.API_HostAddress = http://localhost:5283
+
+GET {{NST.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
