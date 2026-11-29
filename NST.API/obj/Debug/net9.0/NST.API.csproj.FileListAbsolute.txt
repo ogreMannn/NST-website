@@ -32,3 +32,4 @@ D:\PhotoBlend\backend\NST.API\NST.API\obj\Debug\net9.0\refint\NST.API.dll
 D:\PhotoBlend\backend\NST.API\NST.API\obj\Debug\net9.0\NST.API.pdb
 D:\PhotoBlend\backend\NST.API\NST.API\obj\Debug\net9.0\NST.API.genruntimeconfig.cache
 D:\PhotoBlend\backend\NST.API\NST.API\obj\Debug\net9.0\ref\NST.API.dll
+D:\PhotoBlend\backend\NST.API\NST.API\bin\Debug\net9.0\NST.API.staticwebassets.runtime.json

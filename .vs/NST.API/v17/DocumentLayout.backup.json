@@ -7,17 +7,12 @@
       "RelativeMoniker": "D:0:0:{409BD6D7-220E-4F32-8DE1-F468B8737C0C}|NST.API\\NST.API.csproj|solutionrelative:nst.api\\controllers\\stylescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mursa\\AppData\\Local\\Temp\\380be1fc-c10a-4267-ac86-137be3d6f891_NST_Backend_Source(1).zip.891\\NST.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mursa\\AppData\\Local\\Temp\\7da2cc61-a2ca-428b-9ffe-e1194f952d91_NST_Backend_Source(1).zip.d91\\NST.API\\Controllers\\TransformController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mursa\\AppData\\Local\\Temp\\383d16eb-908d-4ef7-92fd-e294bb931e16_NST_Backend_Source(1).zip.e16\\NST.API\\Controllers\\StylesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{409BD6D7-220E-4F32-8DE1-F468B8737C0C}|NST.API\\NST.API.csproj|d:\\photoblend\\backend\\nst.api\\nst.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{409BD6D7-220E-4F32-8DE1-F468B8737C0C}|NST.API\\NST.API.csproj|solutionrelative:nst.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{409BD6D7-220E-4F32-8DE1-F468B8737C0C}|NST.API\\NST.API.csproj|d:\\photoblend\\backend\\nst.api\\nst.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{409BD6D7-220E-4F32-8DE1-F468B8737C0C}|NST.API\\NST.API.csproj|solutionrelative:nst.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,52 +22,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\mursa\\AppData\\Local\\Temp\\380be1fc-c10a-4267-ac86-137be3d6f891_NST_Backend_Source(1).zip.891\\NST.API\\Program.cs",
-              "ToolTip": "C:\\Users\\mursa\\AppData\\Local\\Temp\\380be1fc-c10a-4267-ac86-137be3d6f891_NST_Backend_Source(1).zip.891\\NST.API\\Program.cs [Read Only]",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T22:30:28.638Z",
-              "EditorCaption": " [Read Only]"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "TransformController.cs",
-              "DocumentMoniker": "C:\\Users\\mursa\\AppData\\Local\\Temp\\7da2cc61-a2ca-428b-9ffe-e1194f952d91_NST_Backend_Source(1).zip.d91\\NST.API\\Controllers\\TransformController.cs",
-              "ToolTip": "C:\\Users\\mursa\\AppData\\Local\\Temp\\7da2cc61-a2ca-428b-9ffe-e1194f952d91_NST_Backend_Source(1).zip.d91\\NST.API\\Controllers\\TransformController.cs [Read Only]",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T22:29:36.86Z",
-              "EditorCaption": " [Read Only]"
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PhotoBlend\\backend\\NST.API\\NST.API\\appsettings.json",
+              "RelativeDocumentMoniker": "NST.API\\appsettings.json",
+              "ToolTip": "D:\\PhotoBlend\\backend\\NST.API\\NST.API\\appsettings.json",
+              "RelativeToolTip": "NST.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-29T22:56:26.349Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "StylesController.cs",
-              "DocumentMoniker": "C:\\Users\\mursa\\AppData\\Local\\Temp\\383d16eb-908d-4ef7-92fd-e294bb931e16_NST_Backend_Source(1).zip.e16\\NST.API\\Controllers\\StylesController.cs",
-              "ToolTip": "C:\\Users\\mursa\\AppData\\Local\\Temp\\383d16eb-908d-4ef7-92fd-e294bb931e16_NST_Backend_Source(1).zip.e16\\NST.API\\Controllers\\StylesController.cs [Read Only]",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T22:29:21.458Z",
-              "EditorCaption": " [Read Only]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\PhotoBlend\\backend\\NST.API\\NST.API\\Program.cs",
               "RelativeDocumentMoniker": "NST.API\\Program.cs",
               "ToolTip": "D:\\PhotoBlend\\backend\\NST.API\\NST.API\\Program.cs",
               "RelativeToolTip": "NST.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T20:58:07.031Z"
+              "WhenOpened": "2026-11-27T20:58:07.031Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -82,7 +58,7 @@
               "RelativeDocumentMoniker": "NST.API\\Controllers\\StylesController.cs",
               "ToolTip": "D:\\PhotoBlend\\backend\\NST.API\\NST.API\\Controllers\\StylesController.cs",
               "RelativeToolTip": "NST.API\\Controllers\\StylesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T20:52:38.503Z",
               "EditorCaption": ""
