@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NST.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd1e25488ba3f14d366653754c01b17071dc453e")]
 [assembly: System.Reflection.AssemblyProductAttribute("NST.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NST.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "NST.API.Controllers.StylesController",
+    "Method": "GetStyles",
+    "RelativePath": "api/Styles/styles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
